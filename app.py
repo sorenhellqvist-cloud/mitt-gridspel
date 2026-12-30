@@ -202,6 +202,16 @@ FRAGE_BANK = [
      "falska_stader": ["Edinburgh", "Belfast", "Liverpool", "Aberdeen", "Dublin", "Manchester"],
      "fakta": "Ett transportmuseum vid floden Clyde som öppnade 2011. Det ritades av arkitekten Zaha Hadid och har ett tak som går i sicksack."},
 
+    {"landmark": "Öresundsbron", "ratt_stad": "Malmö", "bild": "malmo_oresundsbron.png",
+     "falska_stader": ["Helsingborg", "Göteborg", "Stockholm", "Kiel", "Rostock", "Oslo"],
+     "fakta": "Bron öppnade år 2000 och går över till Danmark. Tågen kör på det nedre däcket och bilarna på det övre, och sista biten går vägen ned i en tunnel under havet via den konstgjorda ön Peberholm."},
+    {"landmark": "Rialtobron", "ratt_stad": "Venedig", "bild": "venedig_rialtobron.png",
+     "falska_stader": ["Florens", "Verona", "Padua", "Rom", "Amsterdam", "Brygge"],
+     "fakta": "En stenbro över Canal Grande från 1591. I nästan 300 år var den enda bron över kanalen, och på bron finns butiker på båda sidor."},
+    {"landmark": "Stari Most", "ratt_stad": "Mostar", "bild": "mostar_stari-most.png",
+     "falska_stader": ["Sarajevo", "Dubrovnik", "Split", "Kotor", "Belgrad", "Skopje"],
+     "fakta": "En stenbro över floden Neretva från 1566. Den förstördes under kriget 1993 och byggdes upp igen med samma teknik. Modiga dykare hoppar från bron ned i floden, drygt 20 meter."},
+
     # --- Nordamerika ---
     {"landmark": "Frihetsgudinnan", "ratt_stad": "New York", "bild": "new-york_frihetsgudinnan.png",
      "falska_stader": ["Boston", "Philadelphia", "Washington", "Chicago", "Paris", "Toronto"],
@@ -241,6 +251,13 @@ FRAGE_BANK = [
     {"landmark": "Panamakanalen", "ratt_stad": "Panama", "bild": "panama_panamakanalen.png",
      "falska_stader": ["Bogotá", "San José", "Managua", "Cartagena", "Havanna", "Caracas"],
      "fakta": "En 82 kilometer lång kanal som öppnade 1914 och förbinder Atlanten med Stilla havet. Slussar lyfter fartygen 26 meter upp och sedan ned igen."},
+
+    {"landmark": "Brooklyn Bridge", "ratt_stad": "New York", "bild": "new-york_brooklyn-bridge.png",
+     "falska_stader": ["Boston", "Chicago", "Philadelphia", "Pittsburgh", "Montréal", "London"],
+     "fakta": "En hängbro från 1883 mellan Manhattan och Brooklyn. När den öppnade var den världens längsta hängbro och den första som hängde i vajrar av stål."},
+    {"landmark": "Verrazzano-Narrows Bridge", "ratt_stad": "New York", "bild": "new-york_verrazzano-bridge.png",
+     "falska_stader": ["Boston", "San Francisco", "Philadelphia", "Baltimore", "Toronto", "Chicago"],
+     "fakta": "En hängbro från 1964 mellan Brooklyn och Staten Island. Den var världens längsta hängbro fram till 1981, och New York Marathon startar varje år uppe på bron."},
 
     # --- Sydamerika ---
     {"landmark": "Obelisken", "ratt_stad": "Buenos Aires", "bild": "buenos-aires_obelisken.png",
@@ -289,6 +306,22 @@ FRAGE_BANK = [
      "falska_stader": ["London", "Kuala Lumpur", "Hongkong", "Dubai", "Shanghai", "Bangkok"],
      "fakta": "Ett 165 meter högt pariserhjul som öppnade 2008. Ett varv tar ungefär en halvtimme."},
 
+    {"landmark": "Helix Bridge", "ratt_stad": "Singapore", "bild": "singapore_helix-bridge.png",
+     "falska_stader": ["Kuala Lumpur", "Hongkong", "Dubai", "Shanghai", "Bangkok", "Sydney"],
+     "fakta": "En gångbro vid Marina Bay från 2010. Stålkonstruktionen är formad som en DNA-spiral, arvsmassans dubbelspiral."},
+    {"landmark": "Bosporenbron", "ratt_stad": "Istanbul", "bild": "istanbul_bosporenbron.png",
+     "falska_stader": ["Ankara", "Izmir", "Aten", "Baku", "Sofia", "Lissabon"],
+     "fakta": "En hängbro över sundet Bosporen som invigdes 1973. Den förbinder två världsdelar: på ena sidan ligger Europa och på den andra Asien."},
+    {"landmark": "Akashi Kaikyō-bron", "ratt_stad": "Kobe", "bild": "kobe_akashi-kaikyo-bron.png",
+     "falska_stader": ["Osaka", "Tokyo", "Hiroshima", "Yokohama", "Nagasaki", "Busan"],
+     "fakta": "En hängbro från 1998 med ett mittspann på nästan två kilometer. Den hade världens längsta spann av alla hängbroar i över 20 år. Den är byggd för att klara både jordbävningar och tyfoner."},
+    {"landmark": "Howrah Bridge", "ratt_stad": "Kolkata", "bild": "kolkata_howrah-bridge.png",
+     "falska_stader": ["Mumbai", "Delhi", "Dhaka", "Chennai", "Karachi", "Varanasi"],
+     "fakta": "En bro av stål över floden Hooghly som öppnade 1943. Den är byggd helt utan muttrar och bultar, alla delar är nitade ihop, och varje dag korsas den av hundratusentals människor."},
+    {"landmark": "Khaju-bron", "ratt_stad": "Isfahan", "bild": "isfahan_khaju-bron.png",
+     "falska_stader": ["Teheran", "Shiraz", "Bagdad", "Yazd", "Herat", "Samarkand"],
+     "fakta": "En bro från 1650-talet som också fungerar som damm. Mitt på bron finns en paviljong där shahen kunde sitta och se ut över floden."},
+
     # --- Afrika ---
     {"landmark": "Union Buildings", "ratt_stad": "Pretoria", "bild": "pretoria_union-buildings.png",
      "falska_stader": ["Johannesburg", "Kapstaden", "Durban", "Nairobi", "Harare", "Windhoek"],
@@ -298,6 +331,9 @@ FRAGE_BANK = [
     {"landmark": "Operahuset", "ratt_stad": "Sydney", "bild": "sydney_operahuset.png",
      "falska_stader": ["Melbourne", "Brisbane", "Auckland", "Perth", "Adelaide", "Wellington"],
      "fakta": "Invigdes 1973. Taket med sina vita skal ritades av den danske arkitekten Jørn Utzon."},
+    {"landmark": "Sydney Harbour Bridge", "ratt_stad": "Sydney", "bild": "sydney_harbour-bridge.png",
+     "falska_stader": ["Melbourne", "Brisbane", "Auckland", "Perth", "Adelaide", "Wellington"],
+     "fakta": "En bågbro av stål från 1932 som invånarna kallar Klädhängaren. Man kan klättra hela vägen upp på bågen med guide."},
     {"landmark": "Flinders Street Station", "ratt_stad": "Melbourne", "bild": "melbourne_flinders-street-station.png",
      "falska_stader": ["Sydney", "Brisbane", "Adelaide", "Perth", "Auckland", "Wellington"],
      "fakta": "Stadens stora järnvägsstation, med en byggnad från början av 1900-talet. Att mötas under klockorna vid entrén är ett klassiskt sätt att bestämma träff."},
